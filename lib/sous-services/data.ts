@@ -26,7 +26,6 @@ export const IMG = {
   rechercheFuite: "/images/plomberie/reparation-fuite-eau.webp",
   debouchage: "/images/plomberie/debouchage-canalisation.webp",
   siphonLavabo: "/images/plomberie/reparation-siphon-lavabo.webp",
-  evacuationEvier: "/images/plomberie/reparation-evacuation-evier.webp",
   debManuel: "/images/plomberie/debouchage-manuel-wc.webp",
   debFuretManuel: "/images/plomberie/debouchage-furet-manuel.webp",
   debFuretElec: "/images/plomberie/debouchage-furet-electrique.webp",
