@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="320" viewBox="0 0 320 320" fill="none" stroke="#001E56" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.08">
+  <!-- Robinet -->
+  <g transform="translate(30 40)">
+    <path d="M20 0 h24 M32 0 v10" />
+    <path d="M0 16 h52 a12 12 0 0 1 12 12 v10 h-12 v-8 h-52 z" />
+    <path d="M0 14 v18" />
+    <path d="M58 46 q3 6 0 9 q-3 -3 0 -9 z" />
+  </g>
+  <!-- Goutte d'eau -->
+  <g transform="translate(150 30)">
+    <path d="M14 0 c8 12 14 20 14 28 a14 14 0 0 1 -28 0 c0 -8 6 -16 14 -28 z" />
+    <path d="M7 28 a7 7 0 0 0 7 7" />
+  </g>
+  <!-- Clé à molette -->
+  <g transform="translate(215 40) rotate(35)">
+    <path d="M0 0 h56 a6 6 0 0 1 6 6 v4 a6 6 0 0 1 -6 6 h-56 z" />
+    <path d="M62 -4 c10 -10 26 -8 30 4 l-12 6 v8 l12 6 c-4 12 -20 14 -30 4 z" />
+    <circle cx="8" cy="8" r="3" />
+  </g>
+  <!-- Coude de tuyau avec raccords -->
+  <g transform="translate(30 150)">
+    <path d="M0 0 h36 a24 24 0 0 1 24 24 v36" />
+    <path d="M0 16 h36 a8 8 0 0 1 8 8 v36" />
+    <path d="M14 -4 v24 M40 46 h24" />
+  </g>
+  <!-- Flamme (chauffage) -->
+  <g transform="translate(150 140)">
+    <path d="M16 0 c4 12 16 18 16 32 a16 16 0 0 1 -32 0 c0 -8 4 -12 8 -16 c0 6 2 10 6 12 c-2 -10 0 -20 2 -28 z" />
+  </g>
+  <!-- Radiateur -->
+  <g transform="translate(225 150)">
+    <path d="M0 6 h70" />
+    <rect x="4" y="0" width="12" height="50" rx="5" />
+    <rect x="22" y="0" width="12" height="50" rx="5" />
+    <rect x="40" y="0" width="12" height="50" rx="5" />
+    <rect x="58" y="0" width="12" height="50" rx="5" />
+    <path d="M10 50 v8 M64 50 v8" />
+  </g>
+  <!-- Pommeau de douche -->
+  <g transform="translate(70 245)">
+    <path d="M0 0 v-12 h30 v10" />
+    <path d="M14 -2 h32 a4 4 0 0 1 4 4 v2 h-40 v-2 a4 4 0 0 1 4 -4 z" />
+    <path d="M18 12 l-2 8 M30 12 v8 M42 12 l2 8" />
+  </g>
+  <!-- Petites gouttes -->
+  <g transform="translate(185 255)">
+    <path d="M8 0 c5 7 8 11 8 16 a8 8 0 0 1 -16 0 c0 -5 3 -9 8 -16 z" />
+  </g>
+  <g transform="translate(212 280)">
+    <path d="M6 0 c4 5 6 8 6 12 a6 6 0 0 1 -12 0 c0 -4 2 -7 6 -12 z" />
+  </g>
+  <!-- Écrou -->
+  <g transform="translate(275 265)">
+    <path d="M0 -16 l14 8 v16 l-14 8 l-14 -8 v-16 z" />
+    <circle r="6" />
+  </g>
+</svg>

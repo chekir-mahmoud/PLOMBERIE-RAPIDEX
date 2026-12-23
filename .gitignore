@@ -1,0 +1,14 @@
+
+node_modules/
+.next/
+
+*.tsbuildinfo
+
+# Variables d'environnement (clés API)
+.env*
+!.env.example
+
+# Divers
+.vercel
+.DS_Store
+npm-debug.log*

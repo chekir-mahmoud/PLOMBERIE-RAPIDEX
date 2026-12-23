@@ -1,0 +1,14 @@
+{
+  "name": "Plomberie Rapidex",
+  "short_name": "Plomberie Rapidex",
+  "description": "Plombier et chauffagiste à Angers et dans tout le Maine-et-Loire, 24h/24 et 7j/7 : fuite d'eau, débouchage, chauffe-eau, chaudière et pompe à chaleur.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#001E56",
+  "lang": "fr",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/apple-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
