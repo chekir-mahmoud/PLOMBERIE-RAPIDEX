@@ -3,7 +3,7 @@
 import Link from "next/link"
 import LegalPage from "@/components/legal-page"
 import { DEFAULT_PHONE } from "@/lib/phone-config"
-import { BRAND_NAME_UPPER, CONTACT_EMAIL, LEGAL, LEGAL_ADDRESS } from "@/lib/site"
+import { BRAND_NAME_UPPER, CONTACT_EMAIL } from "@/lib/site"
 
 export default function CGV() {
   const phoneConfig = DEFAULT_PHONE
@@ -17,7 +17,7 @@ export default function CGV() {
         <section>
           <h2>Objet et champ d&apos;application</h2>
           <p>
-            Les présentes Conditions Générales de Vente (CGV) s&apos;appliquent à toutes les prestations réalisées par {LEGAL.owner}, {LEGAL.status.toLowerCase()} exerçant sous le nom commercial {BRAND_NAME_UPPER} (SIRET {LEGAL.siret}, {LEGAL_ADDRESS}), ci-après « le Prestataire », pour le compte de ses clients particuliers ou professionnels, ci-après « le Client ».
+            Les présentes Conditions Générales de Vente (CGV) s&apos;appliquent à toutes les prestations réalisées par {BRAND_NAME_UPPER}, ci-après « le Prestataire », pour le compte de ses clients particuliers ou professionnels, ci-après « le Client ».
           </p>
           <p>
             Toute commande implique l&apos;acceptation des présentes CGV. Les conditions particulières figurant sur le devis accepté prévalent sur les présentes CGV.
@@ -80,7 +80,7 @@ export default function CGV() {
         <section>
           <h2>Droit de rétractation</h2>
           <p>
-            Lorsque le contrat est conclu à distance ou au domicile du Client consommateur, celui-ci dispose d&apos;un délai de 14 jours à compter de la conclusion du contrat pour se rétracter, sans avoir à se justifier (articles L221-18 et suivants du Code de la consommation), en adressant sa décision par email ou par courrier aux coordonnées ci-dessous.
+            Lorsque le contrat est conclu à distance ou au domicile du Client consommateur, celui-ci dispose d&apos;un délai de 14 jours à compter de la conclusion du contrat pour se rétracter, sans avoir à se justifier (articles L221-18 et suivants du Code de la consommation), en adressant sa décision par email ou par téléphone aux coordonnées ci-dessous.
           </p>
           <p>
             Conformément à l&apos;article L221-28 du Code de la consommation, le droit de rétractation ne peut pas être exercé :
@@ -118,12 +118,11 @@ export default function CGV() {
         <section>
           <h2>Réclamations et litiges</h2>
           <p>
-            En cas de réclamation ou de litige, le Client est invité à contacter directement {LEGAL.owner}, responsable de {BRAND_NAME_UPPER}, afin de rechercher ensemble une solution amiable :
+            En cas de réclamation ou de litige, le Client est invité à contacter directement {BRAND_NAME_UPPER} afin de rechercher ensemble une solution amiable :
           </p>
           <ul>
             <li>par téléphone au {phoneConfig.display} ;</li>
-            <li>par email à {CONTACT_EMAIL} ;</li>
-            <li>par courrier au {LEGAL_ADDRESS}.</li>
+            <li>par email à {CONTACT_EMAIL}.</li>
           </ul>
           <p>
             Le Prestataire s&apos;engage à étudier chaque réclamation et à y répondre dans les meilleurs délais.
@@ -142,8 +141,7 @@ export default function CGV() {
           <p>
             Pour toute question concernant ces CGV, veuillez nous contacter :<br />
             <strong>Email :</strong> {CONTACT_EMAIL}<br />
-            <strong>Téléphone :</strong> {phoneConfig.display}<br />
-            <strong>Adresse :</strong> {LEGAL_ADDRESS}
+            <strong>Téléphone :</strong> {phoneConfig.display}
           </p>
         </section>
     </LegalPage>

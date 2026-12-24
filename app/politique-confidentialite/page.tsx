@@ -22,6 +22,13 @@ export default function PolitiqueConfidentialite() {
         </section>
 
         <section>
+          <h2>Responsable du traitement</h2>
+          <p>
+            Le responsable du traitement de vos données personnelles est PLOMBERIE RAPIDEX, joignable par email à {CONTACT_EMAIL} ou par téléphone au {phoneConfig.display}.
+          </p>
+        </section>
+
+        <section>
           <h2>Données collectées</h2>
           <p>Nous collectons les données suivantes :</p>
           <ul>

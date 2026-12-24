@@ -3,7 +3,7 @@
 import Link from "next/link"
 import LegalPage from "@/components/legal-page"
 import { DEFAULT_PHONE } from "@/lib/phone-config"
-import { BRAND_NAME_UPPER, CONTACT_EMAIL, LEGAL, LEGAL_ADDRESS, SITE_URL } from "@/lib/site"
+import { BRAND_NAME_UPPER, CONTACT_EMAIL, SITE_URL } from "@/lib/site"
 
 export default function MentionsLegales() {
   const phoneConfig = DEFAULT_PHONE
@@ -18,11 +18,8 @@ export default function MentionsLegales() {
           <h2>Informations légales</h2>
           <p>
             <strong>Nom commercial :</strong> {BRAND_NAME_UPPER}<br />
-            <strong>Raison sociale :</strong> {LEGAL.owner} ({LEGAL.status})<br />
-            <strong>Numéro SIREN :</strong> {LEGAL.siren}<br />
-            <strong>Numéro SIRET :</strong> {LEGAL.siret} (siège social)<br />
-            <strong>Adresse :</strong> {LEGAL_ADDRESS} ({LEGAL.region}), France<br />
-            <strong>Date de création :</strong> {LEGAL.creationDate}<br />
+            <strong>Éditeur du site :</strong> {BRAND_NAME_UPPER}<br />
+            <strong>Zone d&apos;intervention :</strong> Angers et le Maine-et-Loire (49)<br />
             <strong>Téléphone :</strong> {phoneConfig.display}<br />
             <strong>Email :</strong> {CONTACT_EMAIL}
           </p>
@@ -31,7 +28,7 @@ export default function MentionsLegales() {
         <section>
           <h2>Directeur de la publication</h2>
           <p>
-            Le directeur de la publication du site {SITE_URL.replace("https://", "")} est {LEGAL.owner}, {LEGAL.status.toLowerCase()} exerçant sous le nom commercial {BRAND_NAME_UPPER}.
+            Le directeur de la publication du site {SITE_URL.replace("https://", "")} est {BRAND_NAME_UPPER}.
           </p>
         </section>
 

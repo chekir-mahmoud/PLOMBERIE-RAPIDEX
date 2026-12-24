@@ -5,7 +5,7 @@
 // puis relu à chaque chargement de page par le script placé dans <head>,
 // avant le chargement de Google Tag Manager.
 
-export const GTM_ID = "GTM-5G2TKP83"
+export const GTM_ID = "GTM-W8HDCKSM"
 
 export const CONSENT_COOKIE = "adv_consent"
 export const CONSENT_VERSION = 1

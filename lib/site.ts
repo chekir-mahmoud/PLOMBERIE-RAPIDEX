@@ -14,30 +14,10 @@ export const OG_IMAGE_SIZE = { width: 1200, height: 630 }
 export const ogServiceImage = (sousServiceSlug: string) => `/images/og/${sousServiceSlug}.jpg`
 export const ogBlogImage = (articleSlug: string) => `/images/og/blog-${articleSlug}.jpg`
 
-// Identité juridique (mentions légales, CGV, données structurées).
-// ⚠️ À VÉRIFIER : valeurs reprises telles quelles de l'ancien site. Si Plomberie Rapidex est une autre
-// entreprise (ou si le siège a déménagé à Angers), corrigez-les ici : toutes les pages suivent.
+// Identité juridique (mentions légales, CGV, politique de confidentialité) :
+// l'éditeur et le responsable affichés sont Plomberie Rapidex, sans SIRET ni adresse postale.
 export const LEGAL = {
-  owner: "Thomas Meyrand",
-  status: "Entrepreneur individuel",
-  siren: "131 584 187",
-  siret: "131 584 187 00010",
-  street: "32 route d'Avensan",
-  postalCode: "33480",
-  city: "Castelnau-de-Médoc",
-  region: "Gironde",
-  creationDate: "15 octobre 2026",
-}
-export const LEGAL_ADDRESS = `${LEGAL.street}, ${LEGAL.postalCode} ${LEGAL.city}`
-
-// Adresse du siège (données structurées Google), identique aux mentions légales
-export const COMPANY_ADDRESS = {
-  "@type": "PostalAddress",
-  streetAddress: LEGAL.street,
-  postalCode: LEGAL.postalCode,
-  addressLocality: LEGAL.city,
-  addressRegion: LEGAL.region,
-  addressCountry: "FR",
+  owner: BRAND_NAME_UPPER,
 }
 
 // Adresse annoncée à Google dans les données structurées : Angers, sans rue.
